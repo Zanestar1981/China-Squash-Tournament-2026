@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>2026年全国壁球赛事日程表</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: "Microsoft YaHei", "SimHei", "PingFang SC", Arial, sans-serif;
+            background: linear-gradient(135deg, #8B2635 0%, #A73744 50%, #C84B5C 100%);
+            padding: 50px 20px;
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 1500px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 20px;
+            padding: 50px;
+            box-shadow: 0 25px 80px rgba(0,0,0,0.4);
+            animation: fadeIn 0.8s ease-in;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        h1 {
+            text-align: center;
+            color: #8B2635;
+            font-size: 42px;
+            margin-bottom: 15px;
+            font-weight: bold;
+            background: linear-gradient(135deg, #8B2635 0%, #A73744 50%, #C84B5C 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            letter-spacing: 2px;
+        }
+
+        .subtitle {
+            text-align: center;
+            color: #64748b;
+            font-size: 16px;
+            margin-bottom: 40px;
+            font-weight: 300;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: separate;
+            border-spacing: 0;
+            margin: 20px 0;
+            font-size: 15px;
+            overflow: hidden;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+        }
+
+        thead {
+            background: linear-gradient(135deg, #8B2635 0%, #A73744 100%);
+            color: white;
+        }
+
+        th {
+            padding: 22px 15px;
+            text-align: center;
+            font-weight: bold;
+            font-size: 17px;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+            border: none;
+        }
+
+        th:first-child {
+            border-top-left-radius: 15px;
+        }
+
+        th:last-child {
+            border-top-right-radius: 15px;
+        }
+
+        td {
+            padding: 18px 15px;
+            text-align: center;
+            border-bottom: 1px solid #f0f0f0;
+        }
+
+        tbody tr {
+            transition: all 0.3s ease;
+            background-color: #ffffff;
+        }
+
+        tbody tr:nth-child(odd) {
+            background-color: #fef2f2;
+        }
+
+        tbody tr:hover {
+            background: linear-gradient(90deg, #fee2e2 0%, #fecaca 100%);
+            transform: scale(1.02);
+            box-shadow: 0 5px 15px rgba(139, 38, 53, 0.2);
+            cursor: pointer;
+        }
+
+        tbody tr:last-child td:first-child {
+            border-bottom-left-radius: 15px;
+        }
+
+        tbody tr:last-child td:last-child {
+            border-bottom-right-radius: 15px;
+        }
+
+        .序号 {
+            font-weight: bold;
+            color: white;
+            background: linear-gradient(135deg, #8B2635 0%, #A73744 100%);
+            border-radius: 50%;
+            width: 40px;
+            height: 40px;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 16px;
+            box-shadow: 0 4px 10px rgba(139, 38, 53, 0.3);
+        }
+
+        .赛事 {
+            font-weight: 600;
+            color: #1e293b;
+            font-size: 16px;
+        }
+
+        .日期 {
+            color: #991b1b;
+            font-weight: 600;
+            font-size: 15px;
+            background: #fee2e2;
+            padding: 8px 15px;
+            border-radius: 8px;
+            display: inline-block;
+        }
+
+        .星期 {
+            color: #065f46;
+            font-weight: 500;
+            background: #d1fae5;
+            padding: 6px 12px;
+            border-radius: 6px;
+            display: inline-block;
+            font-size: 14px;
+        }
+
+        .地点 {
+            color: #8B2635;
+            font-weight: 600;
+            font-size: 16px;
+            background: #ffe4e6;
+            padding: 8px 15px;
+            border-radius: 8px;
+            display: inline-block;
+        }
+
+        .承办单位 {
+            color: #475569;
+            font-size: 14px;
+            line-height: 1.5;
+        }
+
+        .footer {
+            text-align: center;
+            margin-top: 40px;
+            padding-top: 30px;
+            border-top: 2px solid #e2e8f0;
+            color: #64748b;
+            font-size: 14px;
+        }
+
+        .footer p {
+            margin: 5px 0;
+        }
+
+        .dream-badge {
+            text-align: center;
+            margin-bottom: 30px;
+            padding: 15px;
+            background: linear-gradient(135deg, #8B2635 0%, #A73744 100%);
+            border-radius: 10px;
+            color: white;
+            font-size: 14px;
+            font-weight: 500;
+            letter-spacing: 1px;
+        }
+
+        @media print {
+            body {
+                background: white;
+                padding: 0;
+            }
+            .container {
+                box-shadow: none;
+                padding: 20px;
+            }
+            tbody tr:hover {
+                transform: none;
+            }
+            .dream-badge {
+                background: #8B2635;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>2026年全国壁球赛事日程表</h1>
+        <p class="subtitle">China National Squash Tournament Schedule 2026</p>
+
+        <div class="dream-badge">
+            Powered by Dream Squash Academy Beijing | 梦响壁球俱乐部
+        </div>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>序号</th>
+                    <th>赛事</th>
+                    <th>日期</th>
+                    <th>星期</th>
+                    <th>地点</th>
+                    <th>承办单位</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><span class="序号">1</span></td>
+                    <td class="赛事">全国壁球青少年U系列赛1</td>
+                    <td><span class="日期">3月20日-22日</span></td>
+                    <td><span class="星期">周五至周日</span></td>
+                    <td><span class="地点">龙岩</span></td>
+                    <td class="承办单位">龙岩市体育建设发展有限公司</td>
+                </tr>
+                <tr>
+                    <td><span class="序号">2</span></td>
+                    <td class="赛事">全国壁球公开赛</td>
+                    <td><span class="日期">4月16日-19日</span></td>
+                    <td><span class="星期">周四至周日</span></td>
+                    <td><span class="地点">绍兴</span></td>
+                    <td class="承办单位">绍兴珠江体育文化发展有限公司</td>
+                </tr>
+                <tr>
+                    <td><span class="序号">3</span></td>
+                    <td class="赛事">全国壁球青少年U系列赛2</td>
+                    <td><span class="日期">5月1日-4日</span></td>
+                    <td><span class="星期">周五至周一</span></td>
+                    <td><span class="地点">北京</span></td>
+                    <td class="承办单位">北京梦响传奇体育发展有限公司</td>
+                </tr>
+                <tr>
+                    <td><span class="序号">4</span></td>
+                    <td class="赛事">全国壁球青少年U系列赛3</td>
+                    <td><span class="日期">5月30日-6月1日</span></td>
+                    <td><span class="星期">周六至周一</span></td>
+                    <td><span class="地点">深圳</span></td>
+                    <td class="承办单位">深圳市哈罗体育文化有限公司</td>
+                </tr>
+                <tr>
+                    <td><span class="序号">5</span></td>
+                    <td class="赛事">中国壁球青少年公开赛 (AJSS)</td>
+                    <td><span class="日期">7月14日-19日</span></td>
+                    <td><span class="星期">周一至周六</span></td>
+                    <td><span class="地点">济宁</span></td>
+                    <td class="承办单位">山东省小球运动联合会</td>
+                </tr>
+                <tr>
+                    <td><span class="序号">6</span></td>
+                    <td class="赛事">全国壁球青少年U系列赛4</td>
+                    <td><span class="日期">7月24日-26日</span></td>
+                    <td><span class="星期">周五至周日</span></td>
+                    <td><span class="地点">重庆</span></td>
+                    <td class="承办单位">重庆布波体育科技有限公司</td>
+                </tr>
+                <tr>
+                    <td><span class="序号">7</span></td>
+                    <td class="赛事">全国壁球青少年锦标赛</td>
+                    <td><span class="日期">8月6日-9日</span></td>
+                    <td><span class="星期">周四至周日</span></td>
+                    <td><span class="地点">杭州</span></td>
+                    <td class="承办单位">杭州奋竞体育文化发展有限公司</td>
+                </tr>
+                <tr>
+                    <td><span class="序号">8</span></td>
+                    <td class="赛事">全国壁球青少年U系列赛5</td>
+                    <td><span class="日期">9月12日-14日</span></td>
+                    <td><span class="星期">周六至周一</span></td>
+                    <td><span class="地点">上海</span></td>
+                    <td class="承办单位">上海佰盛体育管理咨询有限公司</td>
+                </tr>
+                <tr>
+                    <td><span class="序号">9</span></td>
+                    <td class="赛事">全国壁球青少年U系列赛6</td>
+                    <td><span class="日期">10月5日-7日</span></td>
+                    <td><span class="星期">周一至周三</span></td>
+                    <td><span class="地点">西安</span></td>
+                    <td class="承办单位">陕西道遥体育科技有限公司</td>
+                </tr>
+                <tr>
+                    <td><span class="序号">10</span></td>
+                    <td class="赛事">全国壁球锦标赛</td>
+                    <td><span class="日期">10月15日-18日</span></td>
+                    <td><span class="星期">周四至周日</span></td>
+                    <td><span class="地点">四川</span></td>
+                    <td class="承办单位">四川体育职业学院</td>
+                </tr>
+                <tr>
+                    <td><span class="序号">11</span></td>
+                    <td class="赛事">全国壁球冠军赛</td>
+                    <td><span class="日期">11月20日-22日</span></td>
+                    <td><span class="星期">周五至周日</span></td>
+                    <td><span class="地点">深圳</span></td>
+                    <td class="承办单位">深圳菁英联合体育文化发展有限公司</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <div class="footer">
+            <p><strong>数据更新时间：2026年1月31日</strong></p>
+            <p>具体赛事安排以官方通知为准 | 如有变动请以主办方最新公告为准</p>
+        </div>
+    </div>
+</body>
+</html>
